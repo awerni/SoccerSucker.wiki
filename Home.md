@@ -1,0 +1,13 @@
+# Welcome to the SoccerSucker wiki!
+This is a R/Shiny Application with a powerful Postgresql backend.
+This software is suitable for betting in groups of less than 50 people.
+A R/Shiny server (community version) and a Postgresql Database server is required.
+If you have an LDAP Server, all users can create their own account in the DB backend.
+Just log in with your LDAP account and register via the GUI afterwards.
+
+If you don't have an LDAP server there are 2 options:
+1. Use storedprocedureNoLDAP.sql and login with any username and the same string as a password.
+2. Use storedproceduresPassword.sql and preregister every user in the database. Use the md5 hash to encrypt the password. 
+ insert into player values ('franz', 'Schubert', 'Franz', 'Austria', md5('Winterreise'));
+
+
