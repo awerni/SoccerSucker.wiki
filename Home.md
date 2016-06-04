@@ -11,3 +11,8 @@ If you don't have an LDAP server there are 2 options:
 1. Use storedprocedureNoLDAP.sql and login with any username and the same string as a password. Users can register on their own.
 2. Use storedproceduresPassword.sql and preregister every user in the database. Use the md5 hash to encrypt the password.
  > insert into player values ('franz', 'Schubert', 'Franz', 'Austria', md5('Winterreise'));
+
+When the game starts, users cannot enter bets anymore. There is a trigger (checkTip) that checks, if everything is entered properly and in time.
+After the soccer game you can update the database. Points are automatically calculated.
+Use the update.sh shell script and modify it dependent on your settings.
+
