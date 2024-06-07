@@ -1,6 +1,6 @@
 # Welcome to the SoccerSucker wiki!
 This is a R/Shiny Application with a powerful Postgresql backend.
-This software is suitable for betting in groups of less than 50 people.
+This software is suitable for betting in groups of less than 100 people.
 A R/Shiny server (community version) and a Postgresql Database server is required.
 If you have an LDAP Server, all users can create their own account in the DB backend.
 Just log in with your LDAP account and register via the GUI afterwards.
